@@ -28,7 +28,7 @@
     "sync": {
       "status": "disabled",
       "message": "Clarity token not configured.",
-      "last_attempted": "2026-12-28T16:27:23.381876+00:00"
+      "last_attempted": "2026-12-29T14:55:46.947887+00:00"
     }
   },
   "source": {
@@ -40,6 +40,6 @@
     "status": "error",
     "message": "401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.",
     "error_type": "Unauthenticated",
-    "last_attempted": "2026-12-28T16:27:23.381905+00:00"
+    "last_attempted": "2026-12-29T14:55:46.947931+00:00"
   }
 }
